@@ -9,7 +9,7 @@ systems that put models to work on real-world problems.
 
 ### 🚀 Featured project — VigilAI
 
-**[VigilAI](https://github.com/vigneshsrinivasan9/blink-whatsapp-alerts) — AI-narrated home security alerts.**
+**[VigilAI](https://github.com/vigneshsrinivasan9/vigilai) — AI-narrated home security alerts.**
 
 Turns consumer Blink cameras into an AI watchdog: on motion, it samples frames
 across the whole clip, has a **GPT-4o vision model describe the activity** in plain
@@ -28,7 +28,7 @@ with automatic failover between channels.
 
 `Python` · `Computer Vision` · `GPT-4o` · `Twilio` · `Telegram` · `Docker`
 
-➡️ **[Explore the repo](https://github.com/vigneshsrinivasan9/blink-whatsapp-alerts)**
+➡️ **[Explore the repo](https://github.com/vigneshsrinivasan9/vigilai)**
 
 ---
 
